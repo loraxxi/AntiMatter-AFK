@@ -3,6 +3,7 @@
 **ANTIMATTER // BY @LORAXXI** — a Windows console keyboard presser with a monochrome animated ASCII banner.
 
 AntiMatter is a small PowerShell application with embedded C# for Windows keyboard input. The interface stays in the Windows console; it is not a web app and does not require a package installation.
+<img width="733" height="321" alt="image" src="https://github.com/user-attachments/assets/1fe092d6-c733-4e4d-9d88-f706b27beac8" />
 
 ## Run it
 
